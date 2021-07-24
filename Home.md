@@ -1,1 +1,1 @@
-Welcome to the angular-ivy-2jymyu wiki!
+The exercise of Angular My Store 
